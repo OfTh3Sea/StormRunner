@@ -91,7 +91,7 @@ This is a single React component. To run it:
 
 1. Drop `StormRunner.jsx` into any React project
 2. Import and render it as the root component
-3. Or paste it into [claude.ai](https://claude.ai) as an artifact — it runs instantly in the browser
+3. Or paste it into [Open in Claude](https://claude.ai) as an artifact — it runs instantly in the browser
 
 ```jsx
 import StormRunner from "./StormRunner";
